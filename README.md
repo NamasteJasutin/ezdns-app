@@ -288,6 +288,23 @@ The Windows desktop client (`ezDNS` tray app + shared window UI) is **not shippe
 
 </details>
 
+<a id="iphone-ipad"></a>
+<details>
+<summary><strong>iPhone &amp; iPad</strong> — <em>no app; use your own ezDNS Server</em></summary>
+
+**Why there is no ezDNS app for iPhone or iPad.** On iOS and iPadOS, every way an app can handle the device's DNS (a DNS proxy, a local tunnel or Apple's DNS Settings API) requires Apple's *Network Extension* capability, and Apple only grants it to members of the paid Apple Developer Program. ezDNS is a free project without that membership, and apps you build yourself with a free Apple ID are not allowed to use it either (they would also stop working every 7 days). So we can't offer an app for iPhone or iPad right now.
+
+**What you can do instead: run ezDNS Server and point your iPhone or iPad at it.**
+1. Run **ezDNS Server** on a box you control: a home server, mini PC or a small VPS.
+2. Connect your devices to it privately with **Tailscale** or **WireGuard**.
+3. Send their DNS to the server:
+   - **Tailscale:** in the admin console under DNS, add your server's Tailscale address as a global nameserver and turn on *Override DNS servers*. Every device running the Tailscale app, iPhone and iPad included, then uses ezDNS. Using the server as an exit node is optional.
+   - **WireGuard:** set `DNS =` to the server's WireGuard address in the iPhone/iPad tunnel.
+
+The server mode that answers your tailnet or WireGuard devices (*tailnet resolver mode*) is being built and tested now and arrives in an upcoming 0.5.x release; the [Server guide](#server) will carry the exact steps. It never changes the server's own DNS and never answers the open internet.
+
+</details>
+
 ---
 
 <a id="server"></a>
