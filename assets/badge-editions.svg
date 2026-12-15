@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="24" viewBox="0 0 248 24" role="img" aria-label="editions: Client · Android · Server (CLI)">
+  <clipPath id="r"><rect width="248" height="24" rx="6"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="64" height="24" fill="#0E1A36"/>
+    <rect x="64" width="184" height="24" fill="#152D66"/>
+  </g>
+  <rect x="0.5" y="0.5" width="247" height="23" rx="5.5" fill="none" stroke="#94B3E8" stroke-opacity="0.28"/>
+  <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" text-anchor="middle">
+    <text x="32" y="16" fill="#9EB1D2" font-weight="500">editions</text>
+    <text x="156" y="16" fill="#EEF4FF" font-weight="600">Client · Android · Server (CLI)</text>
+  </g>
+</svg>

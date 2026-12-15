@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 280" width="1120" height="280" role="img" aria-label="Remote-control your ezDNS Server from the app, coming in 0.6">
+  <defs>
+    <linearGradient id="bgRL" x1="0" y1="0" x2="1120" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2F5FB"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <clipPath id="clipRL">
+      <rect width="1120" height="280" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clipRL)">
+    <rect width="1120" height="280" fill="url(#bgRL)"/>
+    <rect x="0.75" y="0.75" width="1118.5" height="278.5" rx="17.5" fill="none" stroke="#0B1736" stroke-opacity="0.14" stroke-width="1.5"/>
+
+    <rect x="34" y="24" width="142" height="24" rx="12" fill="#E0F2FE" stroke="#0284C7" stroke-opacity="0.45"/>
+    <text x="105" y="40" text-anchor="middle" fill="#005B83" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700">COMING IN v0.6</text>
+    <text x="192" y="40" fill="#0B1736" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Remote-control your ezDNS Server right from the Desktop or Android app</text>
+
+    <g transform="translate(34, 70)">
+      <rect width="310" height="176" rx="14" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.38" stroke-width="1.3"/>
+      <text x="22" y="34" fill="#0284C7" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">YOUR PHONE OR COMPUTER</text>
+      <text x="22" y="60" fill="#0B1736" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">ezDNS App → Server Lens</text>
+      <text x="22" y="88" fill="#49566B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">• Sees "Servers on this network"</text>
+      <text x="22" y="108" fill="#49566B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">• Verifies TLS cert fingerprint once</text>
+      <text x="22" y="128" fill="#49566B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">• Controls Home, Activity, Safe Browsing</text>
+      <text x="22" y="148" fill="#005B83" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">Stays your device's own DNS provider</text>
+    </g>
+
+    <path d="M 358 140 H 750" fill="none" stroke="#65A30D" stroke-width="3" stroke-dasharray="7 5" stroke-linecap="round"/>
+    <path d="M 368 132 L 354 140 L 368 148" fill="none" stroke="#65A30D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 740 132 L 754 140 L 740 148" fill="none" stroke="#65A30D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="424" y="92" width="268" height="32" rx="16" fill="#ECFCCB" stroke="#65A30D" stroke-opacity="0.6"/>
+    <text x="558" y="112" text-anchor="middle" fill="#3F6212" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">DNS-SD (_ezdns._tcp) + Pinned HTTPS</text>
+
+    <rect x="434" y="162" width="248" height="58" rx="12" fill="#FFFFFF" stroke="#0B1736" stroke-opacity="0.14"/>
+    <text x="558" y="185" text-anchor="middle" fill="#0B1736" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">Signed w/ revocable device key</text>
+    <text x="558" y="204" text-anchor="middle" fill="#49566B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5">Local LAN or your own VPN · Zero cloud relay</text>
+
+    <g transform="translate(766, 70)">
+      <rect width="320" height="176" rx="14" fill="#FFFFFF" stroke="#65A30D" stroke-opacity="0.55" stroke-width="1.4"/>
+      <text x="22" y="34" fill="#4D7C0F" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">HEADLESS LINUX SERVER</text>
+      <text x="22" y="60" fill="#0B1736" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">ezDNS Server (ezdnsd)</text>
+      <text x="22" y="88" fill="#49566B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">• Home server, mini PC or Tailscale exit node</text>
+      <text x="22" y="108" fill="#49566B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">• Setup web app w/ one-time setup code</text>
+      <text x="22" y="128" fill="#49566B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">• Issues pairing PIN (never stored on client)</text>
+      <text x="22" y="148" fill="#4D7C0F" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">Revoke any device in web app or CLI</text>
+    </g>
+  </g>
+</svg>

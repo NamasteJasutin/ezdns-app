@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="ezDNS — Easy Internet Booster">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070E1F"/>
+      <stop offset="55%" stop-color="#0D1C3F"/>
+      <stop offset="100%" stop-color="#152D66"/>
+    </linearGradient>
+    <radialGradient id="glowSky" cx="0.78" cy="0.25" r="0.55">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowLime" cx="0.22" cy="0.82" r="0.45">
+      <stop offset="0%" stop-color="#84CC16" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#84CC16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="iconBg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1736"/>
+      <stop offset="100%" stop-color="#132554"/>
+    </linearGradient>
+    <linearGradient id="limeGrad" x1="146" y1="512" x2="878" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#84CC16"/>
+      <stop offset="100%" stop-color="#BEF264"/>
+    </linearGradient>
+    <linearGradient id="railLime" x1="680" y1="170" x2="1150" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="45%" stop-color="#84CC16" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#BEF264"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect width="1200" height="340" rx="22"/>
+    </clipPath>
+    <clipPath id="iconClip">
+      <rect width="1024" height="1024" rx="228"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="340" fill="url(#heroBg)"/>
+    <rect width="1200" height="340" fill="url(#glowSky)"/>
+    <rect width="1200" height="340" fill="url(#glowLime)"/>
+
+    <g stroke="#94B3E8" stroke-opacity="0.06" stroke-width="1">
+      <path d="M 0 85 H 1200 M 0 170 H 1200 M 0 255 H 1200"/>
+      <path d="M 240 0 V 340 M 480 0 V 340 M 720 0 V 340 M 960 0 V 340"/>
+    </g>
+
+    <g opacity="0.92">
+      <path d="M 730 96 H 842 C 884 96 908 118 936 150 L 964 170" fill="none" stroke="#38BDF8" stroke-opacity="0.34" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 730 244 H 842 C 884 244 908 222 936 190 L 964 170" fill="none" stroke="#38BDF8" stroke-opacity="0.34" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 710 170 H 1126" fill="none" stroke="url(#railLime)" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 1094 142 L 1128 170 L 1094 198" fill="none" stroke="#BEF264" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <rect x="742" y="76" width="132" height="30" rx="15" fill="#0E1A36" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2"/>
+      <text x="808" y="95" text-anchor="middle" fill="#BAE6FD" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Cloudflare DoH</text>
+
+      <rect x="742" y="155" width="132" height="30" rx="15" fill="#0E1A36" stroke="#84CC16" stroke-opacity="0.55" stroke-width="1.2"/>
+      <text x="808" y="174" text-anchor="middle" fill="#BEF264" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">Quad9 · Winner</text>
+
+      <rect x="742" y="234" width="132" height="30" rx="15" fill="#0E1A36" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2"/>
+      <text x="808" y="253" text-anchor="middle" fill="#BAE6FD" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">AdGuard DoT</text>
+    </g>
+
+    <g transform="translate(64, 84)">
+      <rect x="-2" y="-2" width="172" height="172" rx="40" fill="none" stroke="#94B3E8" stroke-opacity="0.28" stroke-width="2"/>
+      <g transform="scale(0.1640625)" clip-path="url(#iconClip)">
+        <rect width="1024" height="1024" fill="url(#iconBg)"/>
+        <path d="M 168 256 H 372 C 444 256 488 294 540 376 L 624 512" fill="none" stroke="#38BDF8" stroke-width="64" stroke-linecap="round"/>
+        <path d="M 168 768 H 372 C 444 768 488 730 540 648 L 624 512" fill="none" stroke="#38BDF8" stroke-width="64" stroke-linecap="round"/>
+        <path d="M 146 512 H 848" fill="none" stroke="url(#limeGrad)" stroke-width="88" stroke-linecap="round"/>
+        <path d="M 674 344 L 878 512 L 674 680" fill="none" stroke="#BEF264" stroke-width="88" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+
+    <rect x="272" y="54" width="246" height="28" rx="14" fill="#0E1A36" stroke="#94B3E8" stroke-opacity="0.28" stroke-width="1"/>
+    <circle cx="290" cy="68" r="4.5" fill="#BEF264"/>
+    <text x="304" y="72.5" fill="#DCE8FF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.4">PUBLIC PREVIEW · v0.5.0</text>
+
+    <g transform="translate(272, 102) scale(0.56) translate(-234, -600)" fill="none" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke="#FFFFFF" d="M 234 676 H 314 A 40 40 0 1 0 306 700"/>
+      <path stroke="#BEF264" d="M 354 636 H 428 L 352 716 H 432"/>
+      <path stroke="#FFFFFF" d="M 484 604 V 716 H 522 A 56 56 0 0 0 522 604 Z"/>
+      <path stroke="#FFFFFF" d="M 618 716 V 604 L 684 716 V 604"/>
+      <path stroke="#FFFFFF" d="M 786 620 C 776 604 752 600 734 606 C 714 612 712 636 728 648 C 744 658 770 658 782 672 C 794 686 788 710 764 714 C 742 718 722 710 714 694"/>
+    </g>
+
+    <text x="272" y="206" fill="#BEF264" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">ezDNS — Easy Internet Booster</text>
+    <text x="272" y="239" fill="#EEF4FF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500">On-device encrypted DNS with hedged provider racing, smart blocking,</text>
+    <text x="272" y="263" fill="#9EB1D2" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">and automatic fallback — keeps your VPN tunnel intact.</text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="21.5" fill="none" stroke="#94B3E8" stroke-opacity="0.22" stroke-width="1.5"/>
+  </g>
+</svg>
