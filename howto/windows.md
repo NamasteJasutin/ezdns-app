@@ -4,7 +4,7 @@ Short setup and daily-use guide for Windows 10 and Windows 11. Names below match
 
 ## Choose Desktop or Server
 
-Choose one installer per computer. **Desktop** gives you the tray icon, the four main screens (**Home**, **Activity**, **Coverage** and **Settings**) and a DNS recovery service; it needs Microsoft Edge WebView2 Runtime (already included on Windows 11). **Server** runs without a window for Tailscale or WireGuard peers and leaves Windows' own DNS alone. Both start **Off**.
+Choose one installer per computer. **Desktop** gives you the tray icon, the four main screens (**Home**, **Activity**, **Coverage** and **Settings**) and a DNS recovery service; it needs Microsoft Edge WebView2 Runtime (already included on Windows 11). **Server** runs without a window for Tailscale or WireGuard peers and leaves Windows' own DNS alone. Both start **Off**. Before you turn Server on, set the allowed devices and listening addresses with `ezdnsctl`, as in steps 2 and 3 of [setting up Server](linux.md#set-up-server).
 
 ## Verify and run the installer
 

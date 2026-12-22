@@ -6,13 +6,17 @@ Short setup and daily-use guide for Android 10 and later. Names below match the 
 
 Download the APK for your device from the [release page](../README.md#choose-your-download) and verify `SHA256SUMS`. The release package is `nl.jasutinai.ezdns` and its signer SHA-256 is `c718a6b1ec3e52b7cda9b0b9b9dbd88baf0413404053a4c4b10744c3d3c4483b`.
 
-If you already run an earlier 0.5.x release, open the downloaded APK to update in place while keeping your saved settings and activity. If Android prompts you, allow **Install unknown apps** for the app opening the download, then turn that permission off again. Keep 0.4.0 installed until you have a verified export of your settings.
+Most phones and tablets need the arm64 file. The universal APK works on every supported phone but is larger, and the older ZIP simply contains the arm64 APK.
+
+If you already run an earlier 0.5.x release, open the downloaded APK to update in place while keeping your saved settings and activity. If Android prompts you, allow **Install unknown apps** for the app opening the download, then turn that permission off again. Keep 0.4.0, or a copy signed by someone else, installed until you have a verified export of your settings and a compatible way to import it.
 
 ## Turn on DNS protection
 
 Open ezDNS, turn on DNS protection on **Home** and approve the local VPN prompt. Open **Coverage** to confirm your device's lookups are protected.
 
 ![Android Home screen](../assets/howto/android-home.png)
+
+Android has room for one VPN at a time, and ezDNS uses that spot. If protection stops, check whether another VPN app has taken over.
 
 ## Choose a profile
 

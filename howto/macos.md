@@ -10,6 +10,8 @@ Download the universal app ZIP from the [release page](../README.md#choose-your-
 
 Unzip and move **ezDNS.app** to **Applications** (keep one copy there). If upgrading, quit the old app first and use its service removal option if you registered it there.
 
+If the app says its service is unavailable, keep the setup you had. The standalone daemon is meant for people who already manage the service themselves.
+
 ## First launch
 
 This build is ad-hoc signed without Apple notarization. After verifying the download, open **System Settings → Privacy & Security** to confirm opening **ezDNS.app**.

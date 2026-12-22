@@ -38,107 +38,91 @@ It's free, there's no account, and you can switch it off whenever you like. Give
 
 ---
 
-**[Choose your wording and see when DNS protection is active](https://github.com/NamasteJasutin/ezdns-app/releases/tag/v0.5.4)**
-
-> **Upgrading from 0.5.0–0.5.3: download once by hand**
->
-> GitHub moved where release files are served from, so versions 0.5.0–0.5.3 show "Couldn't check for updates" and won't notify you about this release. Download and install this release once from the [latest release page](https://github.com/NamasteJasutin/ezdns-app/releases/tag/v0.5.4); after that, update notifications work again.
-
-The app answers DNS lookups, caches recent answers and filters domains you choose to block. Use the client on one device or run Server for devices on your private network. Apps with their own DNS service may bypass your choices.
-
-The screenshots show earlier previews. On Windows, Linux, macOS and Android, open **Settings → App wording** to switch between **Classic** (the default) and **New**. Changing the wording leaves your DNS settings alone.
-
-## How-to guides
-
-- [Android guide](howto/android.md) — install or upgrade, turn on protection, Profiles, Blocking and About
-- [Windows guide](howto/windows.md) — Desktop vs Server, SmartScreen, tray and uninstall
-- [Linux guide](howto/linux.md) — Debian/Ubuntu and Fedora packages, upgrades and `ezdnsctl`
-- [macOS guide](howto/macos.md) — Preview: what works, what needs manual setup
+> **Already using 0.5.0 to 0.5.3?** Please download this one by hand, just this once. GitHub moved its release files, so your version can't see the update. After that, update notices work again.
 
 ## Choose your download
 
-| Computer or device | Computer or device |
-|---|---|
-| **Windows**<br>Desktop · x86_64 · **Release** [Setup](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-windows-x86_64.exe)<br>Server · x86_64 · **Release** [Setup](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-windows-x86_64.exe)<br>Desktop · arm64 · **Preview** [Setup](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-windows-arm64.exe)<br>Server · arm64 · **Preview** [Setup](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-windows-arm64.exe) | **macOS**<br>Desktop with Server · x86_64 · **Preview** [App ZIP](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-macos-universal.zip)<br>Desktop with Server · arm64 · **Preview** [App ZIP](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-macos-universal.zip) |
-| **Linux**<br>Desktop · x86_64 · **Release** [RPM](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-x86_64.rpm) / [Tarball](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-x86_64.tar.gz) / [Bazzite](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-x86_64.bazzite.tar.gz) / [DEB](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-x86_64.deb)<br>Server · x86_64 · **Release** [RPM](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-x86_64.rpm) / [DEB](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-x86_64.deb) / [Tarball](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-x86_64.tar.gz)<br>Desktop · arm64 · **Preview** [RPM](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-arm64.rpm) / [Tarball](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-arm64.tar.gz) / [Bazzite](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-arm64.bazzite.tar.gz) / [DEB](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-arm64.deb)<br>Server · arm64 · **Preview** [RPM](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-arm64.rpm) / [DEB](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-arm64.deb) / [Tarball](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-arm64.tar.gz)<br>Server · armv7 · **Preview** [DEB](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-armv7.deb) / [Tarball](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-armv7.tar.gz) / [RPM](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-armv7.rpm) | **Android**<br>Mobile · arm64 · **Release** [APK](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-mobile-android-arm64.apk)<br>Mobile · x86_64 · **Preview** [APK](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-mobile-android-x86_64.apk)<br>Mobile · armv7 · **Preview** [APK](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-mobile-android-armv7.apk)<br>Mobile · universal · **Preview** [APK](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-mobile-android-universal.apk) |
-| **iPhone / iPad**<br>[Use Server over a VPN](#iphone-and-ipad) | **ChromeOS**<br>Try Server over your VPN. Android app support is unverified. |
-| **TVs and other devices**<br>Use Server on your private network. | **Release** means the main install was tested on a device or in a full VM. **Preview** means less testing or a known limit. See [Known limits](#known-limits). |
+Pick your device and you're nearly there. New in 0.5.4: [Choose your wording and see when DNS protection is active](https://github.com/NamasteJasutin/ezdns-app/releases/tag/v0.5.4).
 
-<details><summary>Additional files and previous download names</summary>
+| Your device | Status | Download |
+|---|---|---|
+| **Android phone or tablet** | Release | [APK](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-mobile-android-arm64.apk) |
+| **Windows PC** | Release | [Desktop](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-windows-x86_64.exe) · [Server](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-windows-x86_64.exe) |
+| **Linux PC** | Release | Desktop: [DEB](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-x86_64.deb) · [RPM](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-x86_64.rpm) · [Bazzite](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-x86_64.bazzite.tar.gz) · [Tarball](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-x86_64.tar.gz)<br>Server: [DEB](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-x86_64.deb) · [RPM](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-x86_64.rpm) · [Tarball](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-x86_64.tar.gz) |
+| **Mac** | Preview | [App ZIP](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-macos-universal.zip) ([read this first](howto/macos.md)) |
 
-- **Preview** · [ezDNS-0.5.4-macOS.zip](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-macOS.zip)
-- **Preview** · [ezdnsd-0.5.4-macos-arm64](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdnsd-0.5.4-macos-arm64)
-- **Release** · [ezDNS-0.5.4-android-arm64.apk](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-android-arm64.apk)
-- **Release** · [ezDNS-0.5.4-android-arm64.zip](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-android-arm64.zip)
-- **Release** · [ezdns-daemon_0.5.4-1_amd64.deb](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns-daemon_0.5.4-1_amd64.deb)
-- **Release** · [ezdns-0.5.4-linux-x86_64.tar.gz](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns-0.5.4-linux-x86_64.tar.gz)
-- **Preview** · [ezdns-0.5.4-linux-aarch64.tar.gz](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns-0.5.4-linux-aarch64.tar.gz)
-- **Release** · [ezdns-0.5.4-bazzite-x86_64.tar.gz](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns-0.5.4-bazzite-x86_64.tar.gz)
-- **Release** · [ezdns-0.5.4-bazzite-x86_64.zip](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns-0.5.4-bazzite-x86_64.zip)
-- **Release** · [ezdns@ezdns.nl-0.5.4.zip](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns%40ezdns.nl-0.5.4.zip)
-- **Release** · [ezdns-0.5.4-1.fc43.x86_64.rpm](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns-0.5.4-1.fc43.x86_64.rpm)
-- **Release** · [ezdns-daemon-0.5.4-1.fc43.x86_64.rpm](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns-daemon-0.5.4-1.fc43.x86_64.rpm)
-- **Preview** · [ezdns-0.5.4-1.fc43.aarch64.rpm](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns-0.5.4-1.fc43.aarch64.rpm)
-- **Preview** · [ezdns-daemon-0.5.4-1.fc43.aarch64.rpm](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns-daemon-0.5.4-1.fc43.aarch64.rpm)
+**Desktop** looks after the computer it runs on. **Server** runs at home and looks after your other devices over Tailscale or WireGuard, including an iPhone or iPad, which can't run ezDNS themselves.
+
+**Release** means we tested the main install on a real device or a full virtual machine. **Preview** means less testing, or a limit to know about first. These links suit most phones and Intel or AMD computers.
+
+<p align="center">
+  <img src="assets/howto/android-home.png" alt="ezDNS on Android with DNS protection switched on" width="260" />
+</p>
+
+<details><summary><strong>All files, other processors and older file names</strong></summary>
+
+| System | Edition | Processor | Status | Files |
+|---|---|---|---|---|
+| Windows | Desktop | x86_64 | Release | [Setup](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-windows-x86_64.exe) |
+| Windows | Server | x86_64 | Release | [Setup](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-windows-x86_64.exe) |
+| macOS | Desktop with Server | x86_64 | Preview | [App ZIP](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-macos-universal.zip) |
+| Linux | Desktop | x86_64 | Release | [DEB](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-x86_64.deb) · [RPM](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-x86_64.rpm) · [Bazzite](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-x86_64.bazzite.tar.gz) · [Tarball](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-x86_64.tar.gz) |
+| Linux | Server | x86_64 | Release | [DEB](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-x86_64.deb) · [RPM](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-x86_64.rpm) · [Tarball](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-x86_64.tar.gz) |
+| Windows | Desktop | arm64 | Preview | [Setup](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-windows-arm64.exe) |
+| Windows | Server | arm64 | Preview | [Setup](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-windows-arm64.exe) |
+| macOS | Desktop with Server | arm64 | Preview | [App ZIP](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-macos-universal.zip) |
+| Linux | Desktop | arm64 | Preview | [DEB](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-arm64.deb) · [RPM](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-arm64.rpm) · [Bazzite](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-arm64.bazzite.tar.gz) · [Tarball](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-desktop-linux-arm64.tar.gz) |
+| Linux | Server | arm64 | Preview | [DEB](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-arm64.deb) · [RPM](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-arm64.rpm) · [Tarball](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-arm64.tar.gz) |
+| Linux | Server | armv7 | Preview | [DEB](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-armv7.deb) · [RPM](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-armv7.rpm) · [Tarball](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-server-linux-armv7.tar.gz) |
+| Android | Mobile | arm64 | Release | [APK](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-mobile-android-arm64.apk) |
+| Android | Mobile | x86_64 | Preview | [APK](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-mobile-android-x86_64.apk) |
+| Android | Mobile | armv7 | Preview | [APK](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-mobile-android-armv7.apk) |
+| Android | Mobile | universal | Preview | [APK](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-mobile-android-universal.apk) |
+
+The same files under the names earlier versions used, plus a few extras:
+
+- [ezDNS-0.5.4-macOS.zip](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-macOS.zip)
+- [ezdnsd-0.5.4-macos-arm64](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdnsd-0.5.4-macos-arm64)
+- [ezDNS-0.5.4-android-arm64.apk](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-android-arm64.apk)
+- [ezDNS-0.5.4-android-arm64.zip](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezDNS-0.5.4-android-arm64.zip)
+- [ezdns-daemon_0.5.4-1_amd64.deb](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns-daemon_0.5.4-1_amd64.deb)
+- [ezdns-0.5.4-linux-x86_64.tar.gz](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns-0.5.4-linux-x86_64.tar.gz)
+- [ezdns-0.5.4-linux-aarch64.tar.gz](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns-0.5.4-linux-aarch64.tar.gz)
+- [ezdns-0.5.4-bazzite-x86_64.tar.gz](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns-0.5.4-bazzite-x86_64.tar.gz)
+- [ezdns-0.5.4-bazzite-x86_64.zip](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns-0.5.4-bazzite-x86_64.zip)
+- [ezdns@ezdns.nl-0.5.4.zip](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns%40ezdns.nl-0.5.4.zip)
+- [ezdns-0.5.4-1.fc43.x86_64.rpm](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns-0.5.4-1.fc43.x86_64.rpm)
+- [ezdns-daemon-0.5.4-1.fc43.x86_64.rpm](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns-daemon-0.5.4-1.fc43.x86_64.rpm)
+- [ezdns-0.5.4-1.fc43.aarch64.rpm](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns-0.5.4-1.fc43.aarch64.rpm)
+- [ezdns-daemon-0.5.4-1.fc43.aarch64.rpm](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/ezdns-daemon-0.5.4-1.fc43.aarch64.rpm)
+
+For the technically curious: [PROVENANCE.json](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/PROVENANCE.json) records where each file was built from, and [releases.json](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/releases.json) and [latest.json](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/latest.json) describe this version for scripts and the app itself.
 
 </details>
 
 ## Known limits
 
-- **macOS:** the download can’t install or update its background service by itself. See the [macOS guide](howto/macos.md) before you download. The service may also stop and restart when too many connections are open at once, so lookups can fail for a few seconds.
-- **Windows arm64:** built and inspected, but never run on an arm64 PC.
-- **Linux x86_64:** install, DNS answers and removal were tested on Debian 12 (Desktop and Server) and Fedora 43 (Desktop), and the update from 0.5.3 on Debian 13 (Server). On Fedora 43 Server only the install and service start were checked. Debian 13 Desktop, Ubuntu and Bazzite were not part of this release’s install tests.
-- **Linux arm64 and armv7:** Server was tested in emulated Debian 12. Desktop arm64 was not installed.
+Better you hear it from us.
 
-## iPhone and iPad
-
-There’s no separate iOS app. For example, install Server on a mini PC, Raspberry Pi or VPS. Join it to Tailscale, choose its private tunnel address and allow the iPad’s peer address. Verify a lookup over the tunnel, then add the server’s Tailscale address as your tailnet DNS server. Install Tailscale on the iPad and join the same tailnet. Leave public DNS ports closed.
-
-You can also configure a Tailscale exit node if you want to route other traffic through that machine. It’s optional for DNS. With WireGuard, use the server’s tunnel address in your device’s DNS settings.
+- **Mac:** the download can't install or update its own background service yet, so a new Mac needs manual setup until the installer planned for 0.5.5. The service may also stop and restart when too many connections are open at once, so lookups can fail for a few seconds.
+- **Windows on ARM:** we built and inspected the installers, but never ran them.
+- **Linux on Intel or AMD:** installing, lookups and removing passed on Debian 12 (Desktop and Server) and Fedora 43 (Desktop). So did updating Server from 0.5.3 on Debian 13. On Fedora 43 Server we only checked that it installs and starts. Not tested: Debian 13 Desktop, Ubuntu and Bazzite.
+- **Linux on ARM:** Server passed in an emulated Debian 12 (arm64 and armv7). Not tested: Desktop.
+- **Android:** only one VPN can run at a time, and ezDNS uses that spot. Not tested: ChromeOS.
+- **Everywhere:** apps and browsers with their own built-in DNS may skip ezDNS.
 
 ## Before you install or update
 
-Download [SHA256SUMS](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/SHA256SUMS) and compare the line for each file with `sha256sum FILE` on Linux or `shasum -a 256 FILE` on macOS. Stop on any difference. [PROVENANCE.json](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/PROVENANCE.json) lists the build and file hashes. These records are unsigned. A matching checksum alone cannot tell you who published the file. The [download index](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/releases.json) and [update record](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/latest.json) describe this version.
+1. **Check your download.** Compare it with [SHA256SUMS](https://github.com/NamasteJasutin/ezdns-app/releases/download/v0.5.4/SHA256SUMS): use `Get-FileHash FILE` on Windows, `sha256sum FILE` on Linux or `shasum -a 256 FILE` on a Mac. If the codes differ, don't install it. A match proves the file arrived intact, not who made it.
+2. **Expect a warning on a computer.** Those downloads don't carry a verified publisher's signature yet.
+3. **Updating?** Install over the version you have. Uninstalling first erases your settings on Android.
+4. **Removing it?** Turn protection off first, so your normal DNS comes back, and check that websites still open.
 
-Keep your current installation and saved data during updates. If settings fail to open, leave them intact and retry with a compatible build. Use Pause to stop protection temporarily. Turn it off before removing a client and check that ordinary lookups still work.
+## Guides
 
-## Windows Desktop and Server
+- [Android](howto/android.md): setup, profiles and blocking
+- [Windows](howto/windows.md): Desktop or Server, and the SmartScreen warning
+- [Linux and Server](howto/linux.md): packages, updates and [setting up Server](howto/linux.md#set-up-server)
+- [Mac](howto/macos.md): what works today, and what doesn't yet
 
-Choose one installer per computer. Desktop includes the window and tray and needs Microsoft Edge WebView2 Runtime. Server runs without a window and serves selected tunnel addresses. Both start off. Check the version and the SHA-256 with `Get-FileHash -Algorithm SHA256 FILE` before running setup.
-
-Quit the tray before an upgrade and run the installer for the same edition. For Server, configure allowed peers and listen addresses with `ezdnsctl` before turning it on. To remove either edition, use Installed apps in Windows Settings.
-
-## Android client
-
-![Android home screen](assets/android-home-on.png)
-
-Choose the APK for your device. The legacy ZIP contains the arm64 APK. Verify the package `nl.jasutinai.ezdns` and signer with Android build tools. The certificate SHA-256 is `c718a6b1ec3e52b7cda9b0b9b9dbd88baf0413404053a4c4b10744c3d3c4483b`. For the same package and signer, open the APK to update in place. If prompted, allow Install unknown apps for the app opening the download, then turn that permission off again. Keep 0.4.0 or a differently signed app installed until you have a verified export and a compatible way to import it.
-
-Turn on DNS protection, approve the local VPN and check Coverage. Android has one VPN slot. If another VPN takes over, check which app is active. For recovery, turn off Always-on VPN for this app if enabled and disconnect it. Uninstalling in Android Settings erases this app’s data.
-
-## Mac client
-
-![Mac home screen](assets/mac-home-on.png)
-
-Both Mac links download one universal app with Server inside. The standalone daemon is for existing managed setups. This build is ad-hoc signed and lacks Apple notarization. Review the download before using Privacy & Security in System Settings to confirm opening it.
-
-Quit the old app and use its service removal option first if you registered it there. Keep one copy in Applications. This build can’t install its background service by itself. Read the [macOS guide](howto/macos.md) first. If the service is unavailable, keep your current setup. Check Coverage after turning on. To recover, turn off protection and check your network’s previous DNS settings. Remove the service using the original installation method before deleting the app.
-
-## Fedora and Bazzite clients
-
-![Fedora home screen](assets/linux-home-on.png) ![Gaming Mode](assets/bazzite-on.png)
-
-Desktop requires NetworkManager, systemd-resolved, GTK 3 and WebKitGTK 4.1. Quit the window and tray before upgrading. Keep the same installation method. On Fedora install the matching desktop and daemon RPMs together. The RPMs are unsigned. On Bazzite extract the bundle in Desktop Mode, read the included guide and use `support/linux/install-linux.sh`. Keep the bundle for repairs. Sign out and back in, open the app and check Coverage.
-
-For recovery, turn protection off and check `resolvectl status`. Remove any optional GNOME extension and Steam shortcut using the bundle instructions. Use the package manager for RPMs or the matching `support/linux/uninstall-linux.sh` for a bundle. Keep `/var/lib/ezdns` private and intact.
-
-## Server for Tailscale or WireGuard
-
-Use an Ubuntu or Debian machine you control with systemd 252 or later and glibc 2.36 or later. Install or update the unsigned ezdns-daemon DEB with your package manager. Leave the host resolver alone. A new installation starts off. Stop if the desktop ezdnsd service is active or enabled. The two services conflict.
-
-1. Record your existing client DNS settings. Find the server’s private tunnel address and the peer addresses you want to allow. Keep TCP and UDP port 53 private to the tunnel.
-2. As administrator, start `ezdns-server.service` and check `ezdnsctl server listen list`. Use `ezdnsctl server allow add PEER/32` for each allowed IPv4 peer, or `/128` for IPv6. An explicit list replaces the defaults. Check `ezdnsctl server allow list`.
-3. Use `ezdnsctl server listen add ADDRESS:53` with the server’s own tunnel address. Enclose IPv6 addresses in brackets. Run `ezdnsctl on` and check `ezdnsctl status`. Test DNS from an allowed peer over both TCP and UDP before changing any client settings.
-4. Set the private server address as DNS for the intended VPN clients. Check ordinary and private names. Use `ezdnsctl doctor` for local diagnostics. Stop if checks fail.
-
-To pause, run `ezdnsctl off` after switching clients to another working resolver. To recover or remove, restore the previous VPN DNS settings first. Confirm client lookups, then stop and disable `ezdns-server.service` and remove the package if needed. Keep the state directory for recovery.
+Stuck, or found something odd? [Tell us](https://github.com/NamasteJasutin/ezdns-app/issues), it really helps.
