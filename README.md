@@ -121,9 +121,10 @@ Better you hear it from us.
 ## Guides
 
 - [Android](howto/android.md): setup, profiles and blocking
-- [Windows](howto/windows.md): setup and the SmartScreen warning
+- [Windows](howto/windows.md): setup and SmartScreen
 - [Linux and Server](howto/linux.md): packages, updates and [setting up Server](howto/linux.md#set-up-server)
 - [Mac](howto/macos.md): what works so far
 - [Licence](LICENSE.md): free to use, not open source
+- [Open source inside](OPEN-SOURCE.md): thank you!
 
-Stuck? [Tell us](https://github.com/NamasteJasutin/ezdns-app/issues), it really helps.
+Stuck? [Tell us](https://github.com/NamasteJasutin/ezdns-app/issues).
