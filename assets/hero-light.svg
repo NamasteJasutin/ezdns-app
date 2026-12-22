@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="ezDNS — Easy Internet Booster">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="ezDNS — Easy Internet Booster. Every click starts with a question; ezDNS answers it first, on your device." xmlns:c2pa="http://c2pa.org/manifest">
   <defs>
     <linearGradient id="heroBgL" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#F2F5FB"/>
@@ -17,7 +17,7 @@
       <stop offset="0%" stop-color="#84CC16"/>
       <stop offset="100%" stop-color="#BEF264"/>
     </linearGradient>
-    <linearGradient id="railLimeL" x1="680" y1="170" x2="1150" y2="170" gradientUnits="userSpaceOnUse">
+    <linearGradient id="railLimeL" x1="990" y1="170" x2="1150" y2="170" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0284C7" stop-opacity="0.25"/>
       <stop offset="45%" stop-color="#65A30D"/>
       <stop offset="100%" stop-color="#4D7C0F"/>
@@ -34,27 +34,45 @@
     <rect width="1200" height="340" fill="url(#heroBgL)"/>
     <rect width="1200" height="340" fill="url(#glowSkyL)"/>
 
+    <!-- Subtle architectural grid -->
     <g stroke="#0B1736" stroke-opacity="0.05" stroke-width="1">
       <path d="M 0 85 H 1200 M 0 170 H 1200 M 0 255 H 1200"/>
       <path d="M 240 0 V 340 M 480 0 V 340 M 720 0 V 340 M 960 0 V 340"/>
     </g>
 
+    <!-- Story: many questions from your apps -> answered on-device by ezDNS -> one fast, clean lane -->
     <g>
-      <path d="M 730 96 H 842 C 884 96 908 118 936 150 L 964 170" fill="none" stroke="#0284C7" stroke-opacity="0.30" stroke-width="6" stroke-linecap="round"/>
-      <path d="M 730 244 H 842 C 884 244 908 222 936 190 L 964 170" fill="none" stroke="#0284C7" stroke-opacity="0.30" stroke-width="6" stroke-linecap="round"/>
-      <path d="M 710 170 H 1126" fill="none" stroke="url(#railLimeL)" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 776 62 C 866 62 878 157.04 944 170" fill="none" stroke="#0284C7" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="776" cy="62" r="3" fill="#0284C7" fill-opacity="0.55"/>
+      <path d="M 770 84 C 810 84 828 114.1 858 114.1" fill="none" stroke="#0284C7" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+      <g stroke="#E11D48" stroke-opacity="0.75" stroke-width="2.2" stroke-linecap="round"><path d="M 863 109.1 L 871 117.1 M 871 109.1 L 863 117.1"/></g>
+      <circle cx="770" cy="84" r="3" fill="#0284C7" fill-opacity="0.55"/>
+      <path d="M 767 106 C 857 106 878 162.32 944 170" fill="none" stroke="#0284C7" stroke-opacity="0.32" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="767" cy="106" r="3" fill="#0284C7" fill-opacity="0.55"/>
+      <path d="M 768 128 C 858 128 878 164.96 944 170" fill="none" stroke="#0284C7" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="768" cy="128" r="3" fill="#0284C7" fill-opacity="0.55"/>
+      <path d="M 769 150 C 859 150 878 167.6 944 170" fill="none" stroke="#0284C7" stroke-opacity="0.27" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="769" cy="150" r="3" fill="#0284C7" fill-opacity="0.55"/>
+      <path d="M 777 190 C 867 190 878 172.4 944 170" fill="none" stroke="#0284C7" stroke-opacity="0.32" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="777" cy="190" r="3" fill="#0284C7" fill-opacity="0.55"/>
+      <path d="M 767 212 C 807 212 832 197.3 862 197.3" fill="none" stroke="#0284C7" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+      <g stroke="#E11D48" stroke-opacity="0.75" stroke-width="2.2" stroke-linecap="round"><path d="M 867 192.3 L 875 200.3 M 875 192.3 L 867 200.3"/></g>
+      <circle cx="767" cy="212" r="3" fill="#0284C7" fill-opacity="0.55"/>
+      <path d="M 772 234 C 862 234 878 177.68 944 170" fill="none" stroke="#0284C7" stroke-opacity="0.27" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="772" cy="234" r="3" fill="#0284C7" fill-opacity="0.55"/>
+      <path d="M 767 256 C 857 256 878 180.32 944 170" fill="none" stroke="#0284C7" stroke-opacity="0.32" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="767" cy="256" r="3" fill="#0284C7" fill-opacity="0.55"/>
+      <path d="M 768 278 C 808 278 829 240.2 859 240.2" fill="none" stroke="#0284C7" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+      <g stroke="#E11D48" stroke-opacity="0.75" stroke-width="2.2" stroke-linecap="round"><path d="M 864 235.2 L 872 243.2 M 872 235.2 L 864 243.2"/></g>
+      <circle cx="768" cy="278" r="3" fill="#0284C7" fill-opacity="0.55"/>
+      <circle cx="968" cy="170" r="34" fill="#4D7C0F" fill-opacity="0.08"/>
+      <circle cx="968" cy="170" r="22" fill="#FFFFFF" stroke="#4D7C0F" stroke-width="3"/>
+      <path d="M 959 170 H 975 M 969 163 L 976 170 L 969 177" fill="none" stroke="#4D7C0F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 994 170 H 1126" fill="none" stroke="url(#railLimeL)" stroke-width="8" stroke-linecap="round"/>
       <path d="M 1094 142 L 1128 170 L 1094 198" fill="none" stroke="#4D7C0F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-
-      <rect x="742" y="76" width="132" height="30" rx="15" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.35" stroke-width="1.2"/>
-      <text x="808" y="95" text-anchor="middle" fill="#005B83" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Cloudflare DoH</text>
-
-      <rect x="742" y="155" width="132" height="30" rx="15" fill="#ECFCCB" stroke="#65A30D" stroke-opacity="0.65" stroke-width="1.2"/>
-      <text x="808" y="174" text-anchor="middle" fill="#3F6212" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">Quad9 · Winner</text>
-
-      <rect x="742" y="234" width="132" height="30" rx="15" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.35" stroke-width="1.2"/>
-      <text x="808" y="253" text-anchor="middle" fill="#005B83" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">AdGuard DoT</text>
     </g>
 
+    <!-- App Icon (R2-05 ez-monorail) -->
     <g transform="translate(64, 84)">
       <rect x="-2" y="-2" width="172" height="172" rx="40" fill="none" stroke="#0B1736" stroke-opacity="0.14" stroke-width="2"/>
       <g transform="scale(0.1640625)" clip-path="url(#iconClipL)">
@@ -66,10 +84,7 @@
       </g>
     </g>
 
-    <rect x="272" y="54" width="246" height="28" rx="14" fill="#FFFFFF" stroke="#0B1736" stroke-opacity="0.16" stroke-width="1"/>
-    <circle cx="290" cy="68" r="4.5" fill="#65A30D"/>
-    <text x="304" y="72.5" fill="#0B1736" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.4">PUBLIC PREVIEW · v0.5.0</text>
-
+    <!-- Vector wordmark paths (light-mode palette) -->
     <g transform="translate(272, 102) scale(0.56) translate(-234, -600)" fill="none" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
       <path stroke="#0B1736" d="M 234 676 H 314 A 40 40 0 1 0 306 700"/>
       <path stroke="#65A30D" d="M 354 636 H 428 L 352 716 H 432"/>
@@ -78,10 +93,12 @@
       <path stroke="#0B1736" d="M 786 620 C 776 604 752 600 734 606 C 714 612 712 636 728 648 C 744 658 770 658 782 672 C 794 686 788 710 764 714 C 742 718 722 710 714 694"/>
     </g>
 
-    <text x="272" y="206" fill="#4D7C0F" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">ezDNS — Easy Internet Booster</text>
-    <text x="272" y="239" fill="#0B1736" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500">On-device encrypted DNS with hedged provider racing, smart blocking,</text>
-    <text x="272" y="263" fill="#49566B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">and automatic fallback — keeps your VPN tunnel intact.</text>
+    <!-- Tagline & promise -->
+    <text x="272" y="206" fill="#4D7C0F" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">Easy Internet Booster</text>
+    <text x="272" y="239" fill="#0B1736" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Every click starts with a question: where is it?</text>
+    <text x="272" y="263" fill="#49566B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">ezDNS answers first. On your device, private, before the page loads.</text>
 
+    <!-- Outer hairline border -->
     <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="21.5" fill="none" stroke="#0B1736" stroke-opacity="0.14" stroke-width="1.5"/>
   </g>
-</svg>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3ZmNlNzE1OS1kNjEwLTQ4MzItOGEyMS0zNGE2Nzg0ODdlM2MAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPVBqXAPIcELDtids51C2rkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1ZjViOWQxOC1hYTNhLTQ2ZTctOTk2NS0xMzVmYWNhMmVlM2ZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo3xop1D5L1BKBlCuiUGAhFQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggHFXAz6nWRwR6RI4R/pnGE8ltDv/niLMuCPNFjp7WccqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCTdtbZ+feCs2bwLt1ZZlgkAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYII9DZLWyCMQVrRqmBJkjet2i13/gxbWvGRXh18UloqMdZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSEbZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjdmY2U3MTU5LWQ2MTAtNDgzMi04YTIxLTM0YTY3ODQ4N2UzYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmY4NDcyNzEyLTFmZGEtNDM3Zi1hMDlkLTJhYWMyNDI0Mzk2ZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAcVcDPqdZHBHpEjhH+mcYTyW0O/+eIsy4I80WOntZxyqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggJlxIyWEEW4qwemWCVTM27u6blziH67fo2R4Mzv2KuimiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg3uCKRhZGRkfxToIFzVRW/AF5x05njh9xkp0GKZ40Vix0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOMWoEi6ohidNHoGho9C6nvCpg5oNQwWsb3HyZqW6DR1BNv6fYDCWHSfbMwVTW6hbxXFBxe1u7cyZe7a5wcX1b8=</c2pa:manifest></metadata></svg>
