@@ -10,6 +10,34 @@
 
 [![Release 0.5.4](badges/release.svg)](https://github.com/NamasteJasutin/ezdns-app/releases/tag/v0.5.4) ![Windows · Linux · macOS · Android](badges/platforms.svg) ![Stable](badges/status.svg)
 
+## So, what is ezDNS?
+
+Let's assume you know a couple: **Jane & Joe**. You've been to their place a hundred times. If I asked you where they live, you'd just point: "over there, blue door."
+
+But now I want to send them a letter. Pointing won't help me. The postman needs an address.
+
+**That's DNS, in a nutshell.** You know the name, `youtube.com`. Your phone needs the address. So before anything loads, it has to ask someone: *"Hey, where does YouTube live?"*
+
+Now imagine having to remember the address of everyone in the world. You couldn't, and neither can your local postman. He knows his own neighbourhood. For a house on the other side of the planet, he asks the next post office, which may have to ask another one. Meanwhile, you're looking at a blank page.
+
+And here's the funny part: the device you're reading this on probably asks **just the one post office it was given**, by your internet provider or whatever Wi-Fi you're on. You never picked it. Slow day over there? You wait. Closed? "The internet is down", even though your connection is perfectly fine.
+
+**We thought: why not just ask better post offices?**
+
+That's ezDNS. It asks some of the biggest and fastest ones around, and it doesn't bet everything on one. If the first takes too long, it asks another and runs with whoever answers first. And while we're at it:
+
+- **It remembers.** Asked for Jane & Joe a minute ago? It still knows, so you get the answer almost instantly.
+- **It seals the envelope.** Your questions to those post offices travel encrypted, so nobody else on the café Wi-Fi gets to read them. Only if none of them can be reached does it fall back to your normal DNS, so you're not left stranded.
+- **It bins the junk mail.** Known ad, tracking and malware addresses can be blocked before they ever reach you.
+
+Now, because we're friends: **it won't make your downloads faster.** The road to Jane & Joe's house stays the same. You just stop standing around waiting for directions. You'll feel it most when apps and pages start loading, and on those days when your normal DNS is having a moment.
+
+It's free, there's no account, and you can switch it off whenever you like. Give it a week. If you don't notice a thing, no hard feelings. 😉
+
+**[Get ezDNS for your device ↓](#choose-your-download)**
+
+---
+
 **[Choose your wording and see when DNS protection is active](https://github.com/NamasteJasutin/ezdns-app/releases/tag/v0.5.4)**
 
 > **Upgrading from 0.5.0–0.5.3: download once by hand**
