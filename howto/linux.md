@@ -42,6 +42,8 @@ Server answers DNS for your other devices through a private tunnel, which is how
 
 **Keep port 53 private to the tunnel.** An open DNS server on the internet gets abused quickly. A Tailscale exit node is optional and only matters if you want your other traffic to go through that machine too.
 
+Want the finer points, such as Tailscale's admin settings, WireGuard and what gets logged? They're in [Server in depth](../docs/SERVER.md).
+
 To pause Server, first switch your devices to another working DNS server, then run `ezdnsctl off`. To remove it, put the old DNS settings back, confirm that lookups work, stop and disable `ezdns-server.service`, and then remove the package.
 
 ## Check status and diagnostics

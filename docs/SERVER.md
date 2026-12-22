@@ -1,11 +1,17 @@
 # ezDNS — Easy Internet Booster
 
+> **Just getting started?** Follow the short steps in [setting up Server](../howto/linux.md#set-up-server) first.
+> This page is for when you want the details.
+
 ## Use ezDNS from iPhone, iPad and any device on your tailnet
 
 Run ezDNS Server on one or preferably two Linux machines you control. Connect
 your devices with Tailscale or WireGuard. The tunnel carries DNS to the server,
 where the same encrypted upstreams, cache, blocklists, Safe Browsing and default
 profile apply to all its clients. The server keeps its own system resolver.
+
+For the separate Windows service, follow [the Windows guide](../howto/windows.md).
+The peer configuration and rollback guidance here apply to both editions.
 
 There is no native ezDNS app for iPhone or iPad. An on-device DNS provider
 would require Apple's [Network Extension capability](https://developer.apple.com/help/account/reference/supported-capabilities-ios/).
@@ -15,9 +21,8 @@ uses the VPN app you already have.
 
 ### Start a server
 
-Use the amd64 Debian package (`ezdns-daemon_<version>-1_amd64.deb`) for
-Ubuntu 24.04 or Debian 13 (systemd 255 or newer, glibc 2.39 or newer). A
-daemon-only Fedora RPM returns in a later release. Verify the
+Use the **daemon-only** Fedora RPM or the matching Server DEB for Ubuntu
+24.04 or Debian 12 or 13 (systemd 252 or newer, glibc 2.36 or newer). Verify the
 download against the release's `SHA256SUMS`. Installation leaves both modes
 off on a new machine. The server runs without NetworkManager or
 systemd-resolved. A resolver already bound to loopback port 53 can stay there.
@@ -112,6 +117,18 @@ and `sudo ezdnsctl server clients` on both hosts. A waiting or degraded server
 needs attention before advertising it to the whole tailnet.
 
 ### Set up Tailscale DNS
+
+Run `ezdnsctl doctor` on each server. For an active Tailscale listener the CLI
+reads the local Tailscale DNS preference with a two-second timeout. The
+read-only check reports whether the host accepts or ignores tailnet DNS.
+A missing client, denied access, timeout or ambiguous result means unknown.
+The CLI never prints the preferences. `ezdnsctl status` warns about acceptance
+or an unknown result. `ezdnsctl doctor --json` returns `tailnetDns` and
+`message`. Existing `--json status` output stays unchanged.
+
+Stop if the result is `accepting` or `unknown`. Fix that
+before you point other devices at this server. An `ignored` result clears this check alone. Desktop and
+WireGuard-only installations return `notApplicable` without calling Tailscale.
 
 **Check both servers first.** The following admin changes affect devices
 that accept tailnet DNS, including servers. Before editing any nameserver,
